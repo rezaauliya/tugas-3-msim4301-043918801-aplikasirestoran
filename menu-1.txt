@@ -1,0 +1,10 @@
+Nasi Goreng, 20000.0, Makanan
+Nasi Padang, 25000.0, Makanan
+Nasi Uduk, 15000.0, Makanan
+Nasi Bakar, 23000.0, Makanan
+Nasi Rames, 18000.0, Makanan
+Es Teh Manis, 10000.0, Minuman
+Es Teh Lemon, 13000.0, Minuman
+Es Jeruk, 12000.0, Minuman
+Cappucinno, 18000.0, Minuman
+Air Mineral, 6000.0, Minuman
